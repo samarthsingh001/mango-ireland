@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mango Grove Ireland — Fresh Tropical Mangoes Delivered</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">
+      <span class="logo-icon">🥭</span>
+      <span class="logo-text">Mango Grove <span class="logo-ie">Ireland</span></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#products">Shop</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="cart-btn" onclick="toggleCart()">
+      🛒 Cart <span class="cart-count" id="cart-count">0</span>
+    </button>
+    <button class="nav-toggle" onclick="toggleNav()">&#9776;</button>
+  </nav>
+
+  <!-- CART SIDEBAR -->
+  <div class="cart-sidebar" id="cart-sidebar">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button onclick="toggleCart()" class="close-cart">✕</button>
+    </div>
+    <div class="cart-items" id="cart-items">
+      <p class="empty-cart">Your cart is empty.</p>
+    </div>
+    <div class="cart-footer" id="cart-footer" style="display:none">
+      <p class="cart-total">Total: €<span id="cart-total">0.00</span></p>
+      <button class="checkout-btn" onclick="checkout()">Checkout →</button>
+    </div>
+  </div>
+  <div class="cart-overlay" id="cart-overlay" onclick="toggleCart()"></div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="hero-tag">Fresh from the Tropics to Your Door</p>
+      <h1>Ireland's Finest<br /><span class="highlight">Mango Delivery</span></h1>
+      <p class="hero-sub">Premium Alphonso, Kent & Tommy Atkins mangoes, sourced directly from India and Brazil — delivered fresh across all of Ireland.</p>
+      <div class="hero-actions">
+        <a href="#products" class="btn-primary">Shop Now</a>
+        <a href="#about" class="btn-secondary">Learn More</a>
+      </div>
+      <div class="hero-badges">
+        <div class="badge"><span>🚚</span> Free Delivery over €40</div>
+        <div class="badge"><span>🌿</span> 100% Natural</div>
+        <div class="badge"><span>⭐</span> 4.9 / 5 Rating</div>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="mango-blob">
+        <div class="mango-main">🥭</div>
+        <div class="float-emoji e1">🍋</div>
+        <div class="float-emoji e2">🌿</div>
+        <div class="float-emoji e3">⭐</div>
+        <div class="float-emoji e4">🥭</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <section class="trust-bar">
+    <div class="trust-item"><span>🇮🇪</span> Delivered across Ireland</div>
+    <div class="trust-item"><span>✈️</span> Air-flown for freshness</div>
+    <div class="trust-item"><span>🧺</span> Hand-picked quality</div>
+    <div class="trust-item"><span>♻️</span> Eco-friendly packaging</div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products" id="products">
+    <div class="section-header">
+      <p class="section-tag">Our Collection</p>
+      <h2>Fresh Mango Varieties</h2>
+      <p class="section-sub">Each variety is ripened to perfection and delivered within 48 hours of your order.</p>
+    </div>
+    <div class="product-grid" id="product-grid"></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-image">
+      <div class="about-blob">
+        <span class="about-emoji">🌳</span>
+      </div>
+    </div>
+    <div class="about-content">
+      <p class="section-tag">Our Story</p>
+      <h2>Bringing the Tropics to Ireland</h2>
+      <p>We started Mango Grove Ireland in 2021 with a simple mission: give everyone in Ireland access to genuinely fresh, tree-ripened mangoes — the kind you'd find at a tropical market, not a supermarket shelf.</p>
+      <p>We partner directly with small family farms in India (Ratnagiri Alphonso) and Brazil (Kent & Tommy Atkins), cutting out middlemen so you get better fruit at a fairer price.</p>
+      <div class="about-stats">
+        <div class="stat"><strong>5,000+</strong><span>Happy Customers</span></div>
+        <div class="stat"><strong>3</strong><span>Countries Sourced</span></div>
+        <div class="stat"><strong>48h</strong><span>Delivery Time</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="section-header">
+      <p class="section-tag">Reviews</p>
+      <h2>What Our Customers Say</h2>
+    </div>
+    <div class="testimonial-grid">
+      <div class="testimonial-card">
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p>"The Alphonso mangoes are absolutely incredible. Tastes just like back home in Mumbai. So happy to find this in Dublin!"</p>
+        <div class="reviewer"><strong>Priya M.</strong> — Dublin</div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p>"Ordered a box for a garden party. Everyone was blown away by the quality. Next-day delivery was spot on too."</p>
+        <div class="reviewer"><strong>Ciarán O'B.</strong> — Galway</div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p>"Gifted a premium box to my mum for her birthday — she said it was the best present she's ever received. Will order again!"</p>
+        <div class="reviewer"><strong>Aoife K.</strong> — Cork</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="section-header">
+      <p class="section-tag">Get In Touch</p>
+      <h2>We'd Love to Hear from You</h2>
+    </div>
+    <div class="contact-wrapper">
+      <div class="contact-info">
+        <div class="contact-item"><span>📍</span><div><strong>Address</strong><p>14 Orchard Lane, Dublin 2, D02 XY45, Ireland</p></div></div>
+        <div class="contact-item"><span>📧</span><div><strong>Email</strong><p>hello@mangogrove.ie</p></div></div>
+        <div class="contact-item"><span>📞</span><div><strong>Phone</strong><p>+353 1 234 5678</p></div></div>
+        <div class="contact-item"><span>🕐</span><div><strong>Hours</strong><p>Mon–Sat: 9am – 6pm</p></div></div>
+      </div>
+      <form class="contact-form" onsubmit="submitForm(event)">
+        <div class="form-row">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+        </div>
+        <input type="text" placeholder="Subject" />
+        <textarea placeholder="Your message..." rows="5" required></textarea>
+        <button type="submit" class="btn-primary">Send Message →</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="logo-icon">🥭</span>
+        <span class="logo-text">Mango Grove <span class="logo-ie">Ireland</span></span>
+        <p>Fresh tropical mangoes delivered to your door across all of Ireland.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#products">Shop</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Varieties</h4>
+        <ul>
+          <li><a href="#products">Alphonso</a></li>
+          <li><a href="#products">Kent</a></li>
+          <li><a href="#products">Tommy Atkins</a></li>
+          <li><a href="#products">Gift Boxes</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Follow Us</h4>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Twitter / X</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Mango Grove Ireland. All rights reserved.</p>
+      <p>Registered in Ireland · VAT IE9876543B</p>
+    </div>
+  </footer>
+
+  <!-- ORDER MODAL -->
+  <div class="modal-overlay" id="modal-overlay" onclick="closeModal()"></div>
+  <div class="modal" id="order-modal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <h3 id="modal-title">Order Placed!</h3>
+    <p id="modal-msg">Thank you for your order. We'll confirm via email shortly.</p>
+    <button class="btn-primary" onclick="closeModal()">Continue Shopping</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
